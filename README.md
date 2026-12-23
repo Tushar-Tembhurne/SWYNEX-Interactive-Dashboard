@@ -20,5 +20,4 @@ An interactive single-page Power BI dashboard designed to communicate the main r
 * **Year:** Multi-select checkbox filter (`2022`, `2023`, `2024`) to slice all KPIs and visuals by specific years[cite: 5].
 
 ### Preview
-![Retail Sales Power BI Dashboard](<img width="1291" height="720" alt="Screenshot 2026-12-23 214336" src="https://github.com/user-attachments/assets/b6ce1dd5-459f-473c-9b8b-21725cfc7854" />
-)
+(<img width="1291" height="720" alt="Screenshot 2026-12-23 214336" src="https://github.com/user-attachments/assets/b6ce1dd5-459f-473c-9b8b-21725cfc7854" />)
